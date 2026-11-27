@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", "Noto Sans Tamil", Georgia, serif;
+  --font-sans: "Poppins", "Noto Sans Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-midnight: #070B1A;
+  --color-night-card: #0F172E;
+  --color-night-elevated: #16213E;
+  --color-gold: #E8C27A;
+  --color-gold-bright: #F6D89B;
+  --color-peach: #F4A98B;
+  --color-ivory: #FBF7F0;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #070B1A;
+    color: #FBF7F0;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+@keyframes flicker {
+  0%, 100% {
+    transform: scale(1) rotate(-1.5deg);
+    opacity: 0.95;
+  }
+  25% {
+    transform: scale(1.06, 0.96) rotate(1.5deg);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(0.96, 1.05) rotate(-1deg);
+    opacity: 0.9;
+  }
+  75% {
+    transform: scale(1.03, 0.98) rotate(1deg);
+    opacity: 1;
+  }
+}
+
+@keyframes smokeRise {
+  0% {
+    transform: translateY(0) scale(0.7);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-28px) scale(1.6);
+    opacity: 0;
+  }
+}
+
+@keyframes flightDash {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.06) translate3d(0, -1.2%, 0);
+  }
+}
+
+.candle-flame {
+  transform-origin: center bottom;
+  animation: flicker 1.6s ease-in-out infinite;
+}
+
+.smoke-wisp {
+  animation: smokeRise 1.4s ease-out forwards;
+}
+
+.flight-dash-line {
+  animation: flightDash 3s linear infinite;
+}
+
+.ken-burns-active {
+  animation: kenBurnsSlow 12s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .candle-flame,
+  .flight-dash-line,
+  .ken-burns-active {
+    animation: none;
+  }
+}
+

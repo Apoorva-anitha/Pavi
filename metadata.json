@@ -1,0 +1,6 @@
+{
+  "name": "A Little Birthday Surprise For You",
+  "description": "Put your headphones on and tap to open...",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
