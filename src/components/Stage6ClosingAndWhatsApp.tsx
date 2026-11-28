@@ -70,7 +70,7 @@ export function Stage6ClosingAndWhatsApp() {
               Always Here For You
             </h3>
             <p className="mt-2.5 text-sm leading-relaxed text-[#FBF7F0]/85">
-              Whenever you feel low, whenever you need a shoulder, whenever you
+              Whenever you feel low, whenever you need someone to lean on, whenever you
               need to rant, or whenever you feel overwhelmed—tap below and call
               or message anytime. Always there for you, best friend.
             </p>
@@ -83,7 +83,7 @@ export function Stage6ClosingAndWhatsApp() {
               rows={4}
               value={wishText}
               onChange={(e) => setWishText(e.target.value)}
-              placeholder="Write your birthday wish, a rant, or anything on your heart..."
+              placeholder="Write your birthday wish, your rant, or anything on your heart..."
               className="mt-5 w-full resize-none rounded-2xl border border-[#E8C27A]/25 bg-[#070B1A]/80 p-4 text-sm leading-relaxed text-[#FBF7F0] placeholder-[#FBF7F0]/40 transition-colors focus:border-[#E8C27A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E8C27A]/50"
             />
           </div>

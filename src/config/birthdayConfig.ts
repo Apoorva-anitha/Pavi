@@ -63,17 +63,17 @@ export const BIRTHDAY_CONFIG = {
   flightAndVoice: {
     caption:
       '7,500+ km apart, still the person I look up to and count on every single day.',
-    dedicationLabel: 'A Small Dedication',
-    dedicationTitle: 'For a Self-Made Girl Whom We All Admire',
+    dedicationLabel: 'Small Dedication',
+    dedicationTitle: 'For the Self-Made Girl Whom We All Admire',
     dedicationMessage:
-      'Across every mile between Chennai and Switzerland, watching how fearlessly you have built your own path with quiet grace, warmth, and strength is truly inspiring. This little starry corner is a dedication from all of us to a self-made woman who turns every challenge into art.',
+      'Across every mile between Chennai and Switzerland, watching how fearlessly you have built your own path with quiet grace, warmth, and strength is truly inspiring. This little starry corner is our dedication from all of us to this self-made woman who turns every challenge into art.',
   },
 
   // --------------------------------------------------------------------------
   // STAGE 3: INTERACTIVE BIRTHDAY CAKE
   // --------------------------------------------------------------------------
   cake: {
-    prompt: 'Make a wish and blow into your mic (or tap the candles)!',
+    prompt: 'Make your wish and blow into your mic (or tap the candles)!',
     wishGreetingTamil: 'இனிய பிறந்தநாள் நல்வாழ்த்துக்கள்! 🎉',
     wishSubtext: 'May this year bring you calm Swiss mornings, warm laughter, and everything your heart hopes for.',
   },
@@ -97,27 +97,27 @@ export const BIRTHDAY_CONFIG = {
     {
       time: 10,
       text: 'ஈழத்து மண்ணில் பூத்த மலரே பவி...',
-      tamil: 'A blossom born of Eelam soil, Pavi...',
+      tamil: 'Blossom born of Eelam soil, Pavi...',
     },
     {
       time: 15,
       text: 'புன்னகை சிந்திய நந்தவனமே...',
-      tamil: 'A garden glowing with your gentle smile...',
+      tamil: 'Garden glowing with your gentle smile...',
     },
     {
       time: 21,
       text: 'பதினெட்டு வயதில் புயல் அடித்ததே,',
-      tamil: 'At eighteen, a sudden storm struck your path,',
+      tamil: 'At eighteen, sudden storms struck your path,',
     },
     {
       time: 25,
       text: 'தனிமைப் பாதையில் உன்னைத் தள்ளியதே...',
-      tamil: 'Pushing you onto a lonely road...',
+      tamil: 'Pushing you onto that lonely road...',
     },
     {
       time: 31,
       text: 'விடியல் தேடி சுவிஸ் மண் வந்தாய்,',
-      tamil: 'Seeking a new dawn, you arrived on Swiss soil,',
+      tamil: 'Seeking your new dawn, you arrived on Swiss soil,',
     },
     {
       time: 37,
@@ -132,17 +132,17 @@ export const BIRTHDAY_CONFIG = {
     {
       time: 65,
       text: 'சொந்தங்கள் பிரிந்து, நல்வாழ்க்கை தொலைந்து,',
-      tamil: 'Parted from loved ones, a peaceful life lost,',
+      tamil: 'Parted from loved ones, peaceful life lost,',
     },
     {
       time: 70,
       text: 'அந்நிய தேசத்தில் அனலாய் நீ நின்றாய்...',
-      tamil: 'In a foreign land, you stood unwavering like flame...',
+      tamil: 'In that foreign land, you stood unwavering like flame...',
     },
     {
       time: 76,
       text: 'வலிகள் ஆயிரம் உன்னைச் சூழ்ந்த போதும்,',
-      tamil: 'Even when a thousand pains surrounded you,',
+      tamil: 'Even when thousand pains surrounded you,',
     },
     {
       time: 81,
@@ -152,7 +152,7 @@ export const BIRTHDAY_CONFIG = {
     {
       time: 86,
       text: 'விழுந்த இடமெல்லாம் விதையாய் முளைத்தாய்,',
-      tamil: 'Everywhere you fell, you sprouted like a seed,',
+      tamil: 'Everywhere you fell, you sprouted like fresh seeds,',
     },
     {
       time: 92,
@@ -182,7 +182,7 @@ export const BIRTHDAY_CONFIG = {
     {
       time: 118,
       text: 'உன்னை நீயே செதுக்கிய சிற்பம் பவி,',
-      tamil: 'A sculpture carved by yourself, Pavi,',
+      tamil: 'Sculpture carved by your own hands, Pavi,',
     },
     {
       time: 121,
@@ -212,7 +212,7 @@ export const BIRTHDAY_CONFIG = {
     {
       time: 149,
       text: 'நெருப்பாய் நீ உன் நெஞ்சுக்குள் வளர்த்தாய்,',
-      tamil: 'You kept a steady fire burning inside your heart,',
+      tamil: 'You kept steady fire burning inside your heart,',
     },
     {
       time: 154,
@@ -237,7 +237,7 @@ export const BIRTHDAY_CONFIG = {
     {
       time: 169,
       text: 'உனக்கான உலகத்தை நீயே தான் வார்த்தாய்!',
-      tamil: 'And shaped a whole new world of your own!',
+      tamil: 'And shaped your whole new world of your own!',
     },
     {
       time: 172,
@@ -247,7 +247,7 @@ export const BIRTHDAY_CONFIG = {
     {
       time: 176,
       text: 'இன்று பவியின் சரித்திரம் பெண்ணினத்தின் விடியலானது!',
-      tamil: 'Today, Pavi’s history shines as a dawn for women everywhere!',
+      tamil: 'Today, Pavi’s history shines as bright dawn for women everywhere!',
     },
     {
       time: 183,
@@ -267,7 +267,7 @@ export const BIRTHDAY_CONFIG = {
     {
       time: 224,
       text: 'ஒரு அற்புத எழுத்தாளர் நீ என வியக்கிறேன்,',
-      tamil: 'I marvel at what a remarkable writer you are,',
+      tamil: 'I marvel at how truly remarkable our writer is,',
     },
     {
       time: 229,
@@ -332,7 +332,7 @@ export const BIRTHDAY_CONFIG = {
     {
       time: 298,
       text: 'நல்ல மனம் கொண்ட உனக்கு என்றும் நல்லதே நடக்கும் என்பது உண்மை!',
-      tamil: 'For a heart as good as yours, good things will always follow!',
+      tamil: 'For hearts as good as yours, good things will always follow!',
     },
     {
       time: 304,
@@ -397,12 +397,12 @@ export const BIRTHDAY_CONFIG = {
     {
       time: 368,
       text: 'நீ வெறும் பெண்ணல்ல, சகாப்தத்தின் சிற்பம் பவி,',
-      tamil: 'You are not just a woman — you are a monument of an era, Pavi,',
+      tamil: 'You are more than ordinary — you are our monument of an era, Pavi,',
     },
     {
       time: 374,
       text: 'உன் வெற்றிக் கதை இந்த மண்ணுக்கு அற்புதம்!',
-      tamil: 'Your story of triumph is a wonder to this earth!',
+      tamil: 'Your story of triumph is pure wonder to this earth!',
     },
     {
       time: 381,
@@ -570,7 +570,7 @@ export const BIRTHDAY_CONFIG = {
     {
       id: 23,
       src: '/assets/reel_frames/frame_04.jpg',
-      caption: 'A laugh that warms every room',
+      caption: 'Laughter that warms every room',
       location: 'Cozy Café Moments',
       imageClassName: 'object-cover object-[50%_24%]',
     },
@@ -641,21 +641,21 @@ export const BIRTHDAY_CONFIG = {
       id: 1,
       prompt: 'Open when you miss home',
       greeting: 'Across any distance, you are never alone,',
-      body: 'Whenever home feels far away and the distance starts feeling heavy, pause and remind yourself how remarkably strong you are. You have built a whole life on your own courage, and yet you never walk alone—wherever in the world you are, you always have us right behind you, cheering for you, holding you close in thought, and waiting just a call away.',
+      body: 'Whenever home feels far away and the distance starts feeling heavy, pause and remind yourself how remarkably strong you are. You have built your whole life on your own courage, and yet you never walk alone—wherever in this world you are, you always have us right behind you, cheering for you, holding you close in thought, and waiting just one call away.',
       closing: 'You carry home inside you—and you always have us.',
     },
     {
       id: 2,
       prompt: 'Open when you feel low',
-      greeting: 'Hey, step in front of a mirror for a second,',
-      body: 'Look right at the warrior looking back at you. Think of everything you have overcome with grace, grit, and a pure heart. Take a deep breath, let your shoulders drop, and just smile—all is well. You are genuinely great, irreplaceable, and far stronger than whatever temporary cloud is passing over today.',
+      greeting: 'Hey, step in front of your mirror for one second,',
+      body: 'Look right at the warrior looking back at you. Think of everything you have overcome with grace, grit, and pure heart. Take one deep breath, let your shoulders drop, and just smile—all is well. You are genuinely great, irreplaceable, and far stronger than whatever temporary cloud is passing over today.',
       closing: 'Just smile, warrior—all is well, and we believe in you.',
     },
     {
       id: 3,
       prompt: 'Open when you feel exhausted',
-      greeting: 'Take a pause, chill, and breathe,',
-      body: 'You do not have to carry everything at once or rush toward the next milestone today. Put your phone aside for a bit, curl up with something warm, and take real, guilt-free rest. You are doing awesome—truly awesome—even on the quiet days when you simply slow down and recharge.',
+      greeting: 'Pause, chill, and breathe,',
+      body: 'You do not have to carry everything at once or rush toward the next milestone today. Put your phone aside for one bit, curl up with something warm, and take real, guilt-free rest. You are doing awesome—truly awesome—even on those quiet days when you simply slow down and recharge.',
       closing: 'Don’t rush. Rest well today—you’ve more than earned it.',
     },
     {
@@ -669,8 +669,8 @@ export const BIRTHDAY_CONFIG = {
       id: 5,
       prompt: 'Open when you forget how far you’ve come',
       greeting: 'Dear Pavithra Baskaran,',
-      body: 'Think back to eighteen-year-old you stepping into an unfamiliar world with courage in your pocket and dreams in your heart. Look at the woman standing today—a brilliant writer, a pillar of quiet grace who turned every hurdle into a stepping stone. Your journey isn’t ordinary; it’s an epic we’re all proud to witness.',
-      closing: 'ஒரு பெயரல்ல — வரலாறு (Not just a name — history).',
+      body: 'Think back to eighteen-year-old you stepping into an unfamiliar world with courage in your pocket and dreams in your heart. Look at the woman standing today—brilliant writer, pillar of quiet grace who turned every hurdle into another stepping stone. Your journey isn’t ordinary; it’s an epic we’re all proud to witness.',
+      closing: 'ஒரு பெயரல்ல — வரலாறு (Not just one name — history).',
     },
   ] as EnvelopeNote[],
 
@@ -682,7 +682,7 @@ export const BIRTHDAY_CONFIG = {
     paragraphs: [
       'You are stronger than you know, and I am so deeply inspired by your journey. I am always rooting for your success—I know for sure you will reach great heights, and you will always have Abu right by your side. Kannana kanne kalangatha — nitham nitham, neenga odancha ottavaika, you always have us.',
       'You are such an amazing human, and the most striking part about you is your genuine empathy. Stay the same naughty, chutty girl forever! Soon Writer Madam’s book is going to be in everyone’s hands—and by the way, don’t forget this fan of yours when it is.',
-      'I feel genuinely grateful and blessed to actually know you in person. In fact, after a very long time, I seriously opened up to someone—shared my stories and my rants with you (and not just you, even baby tagging along with us!). I really, really enjoyed our calls; they were something that made me forget my daily routine and pressure and just be myself. Thank you for bringing me back to myself.',
+      'I feel genuinely grateful and blessed to actually know you in person. In fact, after so long, I seriously opened up to someone—shared my stories and my rants with you (and not just you, even baby tagging along with us!). I really, really enjoyed our calls; they were something that made me forget my daily routine and pressure and just be myself. Thank you for bringing me back to myself.',
       'Destiny has so many beautiful surprises waiting for your pure heart—don’t worry at all. Eppovume sirichitte irunga, pathukalam! And definitely, I am so, so, so proud of you. Thank you for inspiring me—stay awesome, healthy, and happy, with everything you wish for.',
     ],
     tamilClosing: 'என்றும் அன்புடன், அபூ',

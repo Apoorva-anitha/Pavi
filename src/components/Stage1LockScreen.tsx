@@ -34,7 +34,7 @@ export function Stage1LockScreen({ onUnlock }: Stage1LockScreenProps) {
         onUnlock();
       }, 520);
     } else {
-      setErrorMessage('Not quite that one—tap "Need a gentle hint?" below.');
+      setErrorMessage('Not quite that one—tap "Show gentle hint" below.');
     }
   };
 
@@ -121,7 +121,7 @@ export function Stage1LockScreen({ onUnlock }: Stage1LockScreenProps) {
             className="inline-flex min-h-[44px] cursor-pointer items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-medium text-[#E8C27A]/85 transition-colors hover:text-[#F6D89B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8C27A]/40"
           >
             <HelpCircle className="h-4 w-4" aria-hidden="true" />
-            <span>{showHint ? 'Hide hint' : 'Need a gentle hint?'}</span>
+            <span>{showHint ? 'Hide hint' : 'Show gentle hint'}</span>
           </button>
 
           {showHint && (

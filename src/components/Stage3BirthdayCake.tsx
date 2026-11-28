@@ -253,7 +253,7 @@ export function Stage3BirthdayCake({ onCandlesBlown }: Stage3BirthdayCakeProps) 
 
         <div className="relative z-10 text-center">
           <p className="text-xs font-medium tracking-[0.18em] text-[#E8C27A] uppercase">
-            02 · Make A Birthday Wish
+            02 · Make Your Birthday Wish
           </p>
           <h2 className="mt-2 font-display text-3xl font-semibold text-[#FBF7F0] sm:text-4xl">
             Time to Blow the Candles

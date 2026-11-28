@@ -26,7 +26,7 @@ export function Stage5EnvelopesAndScratch() {
           Open When You Need Them
         </h2>
         <p className="mx-auto mt-2 max-w-lg text-sm text-[#FBF7F0]/75">
-          Tap any sealed envelope below to unfold a note written just for that moment.
+          Tap any sealed envelope below to unfold your note written just for that moment.
         </p>
       </div>
 
